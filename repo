@@ -1,0 +1,9 @@
+render-free-websocket-chat/
+├── server.js          // Express + Socket.IO entry point
+├── package.json       // Render auto-detects “start” script
+├── public/            // static front-end files (same HTML/CSS/JS we wrote)
+│   ├── index.html
+│   ├── style.css
+│   └── client.js
+├── render.yaml        // optional Render Blueprint (one-click deploy)
+└── README.md          // copy-paste instructions + screenshots
